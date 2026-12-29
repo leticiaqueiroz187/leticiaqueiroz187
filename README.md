@@ -25,12 +25,12 @@
 
 | Projeto | O que faz | Stack & Foco | Link |
 | :--- | :--- | :--- | :--- |
-| **C&M Charmes** | Catálogo digital de moda feminina, conjuntos, acessórios e pedidos via WhatsApp | JavaScript · Supabase · E-commerce | [Repo ↗](https://github.com/cm-charmes-store/cm-charmes-store) |
-| **DIO Agent Sec Mentor** | Agente de mentoria em cibersegurança com skills de análise de vulnerabilidades e boas práticas | AppSec · AI Security · Git | [Repo ↗](https://github.com/leticiaqueiroz187/dio-agent-sec-mentor) |
-| **DIO Brute-Force Medusa Lab** | Laboratório de simulação de força bruta (SMB, FTP, DVWA) e mitigações Purple Team | Cibersegurança · Linux · Nmap | [Repo ↗](https://github.com/leticiaqueiroz187/dio-brute-force-medusa-lab) |
-| **DIO Malware Lab (Python)** | Simulação controlada de ransomware e keylogger com foco em controles defensivos | Python · AppSec · Defesa | [Repo ↗](https://github.com/leticiaqueiroz187/dio-malware-lab-python) |
-| **AmazBio-QSAR-Dock** | Pipeline de curadoria molecular, geração de features e divisão por scaffold | Python · RDKit · Pipeline | [Repo ↗](https://github.com/leticiaqueiroz187/amazbio-qsar-dock) |
-| **Java Estudos** | Repositório com exercícios e projetos práticos de back-end em Java | Java · Back-end | [Repo ↗](https://github.com/leticiaqueiroz187/java-estudos) |
+| **C&M Charmes** | Catálogo digital de moda feminina, conjuntos, acessórios e pedidos via WhatsApp | JavaScript · Supabase · E-commerce | [Ver&nbsp;projeto&nbsp;↗](https://github.com/cm-charmes-store/cm-charmes-store) |
+| **DIO Agent Sec Mentor** | Agente de mentoria em cibersegurança com skills de análise de vulnerabilidades e boas práticas | AppSec · AI Security · Git | [Ver&nbsp;projeto&nbsp;↗](https://github.com/leticiaqueiroz187/dio-agent-sec-mentor) |
+| **DIO Brute-Force Medusa Lab** | Laboratório de simulação de força bruta (SMB, FTP, DVWA) e mitigações Purple Team | Cibersegurança · Linux · Nmap | [Ver&nbsp;projeto&nbsp;↗](https://github.com/leticiaqueiroz187/dio-brute-force-medusa-lab) |
+| **DIO Malware Lab (Python)** | Simulação controlada de ransomware e keylogger com foco em controles defensivos | Python · AppSec · Defesa | [Ver&nbsp;projeto&nbsp;↗](https://github.com/leticiaqueiroz187/dio-malware-lab-python) |
+| **AmazBio-QSAR-Dock** | Pipeline de curadoria molecular, geração de features e divisão por scaffold | Python · RDKit · Pipeline | [Ver&nbsp;projeto&nbsp;↗](https://github.com/leticiaqueiroz187/amazbio-qsar-dock) |
+| **Java Estudos** | Repositório com exercícios e projetos práticos de back-end em Java | Java · Back-end | [Ver&nbsp;projeto&nbsp;↗](https://github.com/leticiaqueiroz187/java-estudos) |
 
 <h2 align="center">Tech Stack</h2>
 
