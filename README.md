@@ -37,8 +37,8 @@
 
 <table>
   <tr>
-    <td width="300" align="center" valign="middle">
-      <img src="terminal-anim.gif" width="280" alt="Terminal animado leticiaqueiroz187" />
+    <td width="380" align="center" valign="middle">
+      <img src="terminal-anim.svg" width="360" alt="Terminal animado leticia@cachyos" />
     </td>
     <td valign="middle">
       <strong>OS & Shell</strong><br />
@@ -67,13 +67,13 @@
 <h2 align="center">Connect</h2>
 
 <p align="center">
-  <a href="https://leticiaqueiroz187.github.io">
-    <img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=gnubash&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/let%C3%ADcia-queiroz-">
-    <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:leticiaqueiroz187@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <sub>Clique em um dos botões abaixo para acessar:</sub>
+</p>
+
+<p align="center">
+  <a href="https://leticiaqueiroz187.github.io"><img src="https://img.shields.io/badge/PORTFOLIO_%E2%86%97-0d1117?style=for-the-badge&logo=gnubash&logoColor=a855f7&labelColor=0d1117&color=a855f7" alt="Portfolio" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/let%C3%ADcia-queiroz-"><img src="https://img.shields.io/badge/LINKEDIN_%E2%86%97-0d1117?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117&color=a855f7" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:leticiaqueiroz187@gmail.com"><img src="https://img.shields.io/badge/EMAIL_%E2%86%97-0d1117?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117&color=a855f7" alt="Email" /></a>
 </p>
