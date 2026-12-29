@@ -17,83 +17,33 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pillow
-      - name: Build typewriter + white cursor GIF without black box
+      - name: Build clean cursor-only GIF over terminal.jpg
         run: |
           python - <<'EOF'
-          from PIL import Image, ImageDraw, ImageFilter
+          from PIL import Image, ImageDraw
 
           base = Image.open("terminal.jpg").convert("RGB")
           w, h = base.size
 
-          # Versão escurecida de leve para simular texto ainda não "digitado" sem cortar com caixa dura
-          dimmed = base.point(lambda p: int(p * 0.22))
-
-          # Faixa da janela frontal onde o cursor branco corre
-          win_x0 = int(w * 0.23)
-          win_x1 = int(w * 0.88)
-          rows = [
-              (0.415, 0.445, 0.66),  # leticia@cachyos:~$ whoami
-              (0.446, 0.476, 0.72),  # [Belém/PA] [ADS] [Faci Wyden]
-              (0.495, 0.522, 0.47),  # LOADING....
-              (0.524, 0.550, 0.76),  # [Linux] [CachyOS] [Back-end]
-              (0.550, 0.576, 0.74),  # [DevSecOps] [Trivy] [Gitleaks]
-              (0.594, 0.625, 0.68),  # < BACK-END & DB >
-              (0.625, 0.655, 0.72),  # < LINUX & CACHYOS >
-              (0.655, 0.684, 0.70),  # < CYBERSECURITY >
-          ]
+          # Cursor branco discreto no canto inferior da janela frontal
+          cursor_w = max(6, int(w * 0.012))
+          cursor_h = max(14, int(h * 0.022))
+          cx = int(w * 0.67)
+          cy = int(h * 0.655)
 
           frames = []
-          cursor_w = max(5, int(w * 0.010))
-
-          # Máscara suave de revelação (0 = dimmed, 255 = base)
-          mask = Image.new("L", (w, h), 0)
-          mask_draw = ImageDraw.Draw(mask)
-
-          for r_idx, (y0_r, y1_r, end_ratio) in enumerate(rows):
-              y0, y1 = int(h * y0_r), int(h * y1_r)
-              target_x1 = int(w * end_ratio)
-
-              for step in range(1, 6):
-                  cur_x = int(win_x0 + (target_x1 - win_x0) * (step / 5))
-
-                  # Revela a linha atual na máscara sem apagar o resto da imagem
-                  mask_draw.rectangle((win_x0, y0, cur_x, y1), fill=255)
-                  soft_mask = mask.filter(ImageFilter.GaussianBlur(radius=1.2))
-
-                  frame = Image.composite(base, dimmed, soft_mask)
+          for visible in (True, False, True, False, True, False):
+              frame = base.copy()
+              if visible:
                   draw = ImageDraw.Draw(frame)
-
-                  # Cursor branco fino na ponta da linha ativa
-                  draw.rectangle(
-                      (cur_x, y0 + 2, min(win_x1, cur_x + cursor_w), y1 - 2),
-                      fill=(255, 255, 255),
-                  )
-                  frames.append(frame)
-
-              # Mantém a linha revelada no estado final daquela linha
-              mask_draw.rectangle((win_x0, y0, target_x1, y1), fill=255)
-
-          # Final: imagem completa com cursor branco piscando no fim
-          last_y0, last_y1, last_end_r = rows[-1]
-          ly0, ly1 = int(h * last_y0), int(h * last_y1)
-          lx = int(w * last_end_r) + 4
-
-          for on in (True, False, True, False, True, False):
-              f = base.copy()
-              if on:
-                  ImageDraw.Draw(f).rectangle(
-                      (lx, ly0 + 3, lx + cursor_w, ly1 - 3),
-                      fill=(255, 255, 255),
-                  )
-              frames.append(f)
-
-          durations = [85] * (len(frames) - 6) + [450] * 6
+                  draw.rectangle((cx, cy, cx + cursor_w, cy + cursor_h), fill=(255, 255, 255))
+              frames.append(frame)
 
           frames[0].save(
               "terminal-anim.gif",
               save_all=True,
               append_images=frames[1:],
-              duration=durations,
+              duration=500,
               loop=0,
               optimize=True,
           )
@@ -103,5 +53,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add terminal-anim.gif
-          git diff --staged --quiet || git commit -m "chore: smooth typewriter cursor without black box"
+          git diff --staged --quiet || git commit -m "chore: clean white cursor animation"
           git push
