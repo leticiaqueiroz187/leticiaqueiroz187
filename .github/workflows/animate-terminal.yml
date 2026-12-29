@@ -17,74 +17,77 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pillow
-      - name: Build clean typewriter + white cursor GIF
+      - name: Build typewriter + white cursor GIF without black box
         run: |
           python - <<'EOF'
-          from PIL import Image, ImageDraw
+          from PIL import Image, ImageDraw, ImageFilter
 
           base = Image.open("terminal.jpg").convert("RGB")
           w, h = base.size
 
-          # Caixa interna da janela frontal na nova imagem (ajuste fino se precisar)
-          win_x0, win_y0 = int(w * 0.225), int(h * 0.390)
-          win_x1, win_y1 = int(w * 0.895), int(h * 0.680)
+          # Versão escurecida de leve para simular texto ainda não "digitado" sem cortar com caixa dura
+          dimmed = base.point(lambda p: int(p * 0.22))
 
-          # Linhas aproximadas dentro da janela frontal
+          # Faixa da janela frontal onde o cursor branco corre
+          win_x0 = int(w * 0.23)
+          win_x1 = int(w * 0.88)
           rows = [
-              (0.412, 0.442, 0.68),  # leticia@cachyos:~$ whoami
-              (0.445, 0.475, 0.72),  # [Belém/PA] [ADS] [Faci Wyden]
-              (0.492, 0.520, 0.48),  # LOADING....
-              (0.522, 0.548, 0.76),  # [Linux] [CachyOS] [Back-end]
-              (0.548, 0.574, 0.74),  # [DevSecOps] [Trivy] [Gitleaks]
-              (0.592, 0.624, 0.68),  # < BACK-END & DB >
-              (0.624, 0.654, 0.72),  # < LINUX & CACHYOS >
-              (0.654, 0.682, 0.70),  # < CYBERSECURITY >
+              (0.415, 0.445, 0.66),  # leticia@cachyos:~$ whoami
+              (0.446, 0.476, 0.72),  # [Belém/PA] [ADS] [Faci Wyden]
+              (0.495, 0.522, 0.47),  # LOADING....
+              (0.524, 0.550, 0.76),  # [Linux] [CachyOS] [Back-end]
+              (0.550, 0.576, 0.74),  # [DevSecOps] [Trivy] [Gitleaks]
+              (0.594, 0.625, 0.68),  # < BACK-END & DB >
+              (0.625, 0.655, 0.72),  # < LINUX & CACHYOS >
+              (0.655, 0.684, 0.70),  # < CYBERSECURITY >
           ]
 
           frames = []
-          cursor_w = max(6, int(w * 0.011))
+          cursor_w = max(5, int(w * 0.010))
 
-          # Começa com a área interna limpa (mantendo o resto da imagem intacto)
-          clean = base.copy()
-          ImageDraw.Draw(clean).rectangle((win_x0, win_y0, win_x1, win_y1), fill=(10, 10, 10))
+          # Máscara suave de revelação (0 = dimmed, 255 = base)
+          mask = Image.new("L", (w, h), 0)
+          mask_draw = ImageDraw.Draw(mask)
 
           for r_idx, (y0_r, y1_r, end_ratio) in enumerate(rows):
               y0, y1 = int(h * y0_r), int(h * y1_r)
               target_x1 = int(w * end_ratio)
 
               for step in range(1, 6):
-                  frame = clean.copy()
+                  cur_x = int(win_x0 + (target_x1 - win_x0) * (step / 5))
+
+                  # Revela a linha atual na máscara sem apagar o resto da imagem
+                  mask_draw.rectangle((win_x0, y0, cur_x, y1), fill=255)
+                  soft_mask = mask.filter(ImageFilter.GaussianBlur(radius=1.2))
+
+                  frame = Image.composite(base, dimmed, soft_mask)
                   draw = ImageDraw.Draw(frame)
 
-                  # Copia linhas anteriores já concluídas
-                  for prev_y0_r, prev_y1_r, prev_end_r in rows[:r_idx]:
-                      py0, py1 = int(h * prev_y0_r), int(h * prev_y1_r)
-                      px1 = int(w * prev_end_r)
-                      crop = base.crop((win_x0, py0, px1, py1))
-                      frame.paste(crop, (win_x0, py0))
-
-                  # Revela parcialmente a linha atual
-                  cur_x = int(win_x0 + (target_x1 - win_x0) * (step / 5))
-                  crop = base.crop((win_x0, y0, cur_x, y1))
-                  frame.paste(crop, (win_x0, y0))
-
-                  # Cursor branco na ponta da digitação
-                  draw.rectangle((cur_x, y0 + 3, cur_x + cursor_w, y1 - 3), fill=(255, 255, 255))
+                  # Cursor branco fino na ponta da linha ativa
+                  draw.rectangle(
+                      (cur_x, y0 + 2, min(win_x1, cur_x + cursor_w), y1 - 2),
+                      fill=(255, 255, 255),
+                  )
                   frames.append(frame)
 
-          # Quadros finais com o texto completo e cursor branco a piscar
-          full_frame = base.copy()
+              # Mantém a linha revelada no estado final daquela linha
+              mask_draw.rectangle((win_x0, y0, target_x1, y1), fill=255)
+
+          # Final: imagem completa com cursor branco piscando no fim
           last_y0, last_y1, last_end_r = rows[-1]
           ly0, ly1 = int(h * last_y0), int(h * last_y1)
           lx = int(w * last_end_r) + 4
 
           for on in (True, False, True, False, True, False):
-              f = full_frame.copy()
+              f = base.copy()
               if on:
-                  ImageDraw.Draw(f).rectangle((lx, ly0 + 4, lx + cursor_w, ly1 - 4), fill=(255, 255, 255))
+                  ImageDraw.Draw(f).rectangle(
+                      (lx, ly0 + 3, lx + cursor_w, ly1 - 3),
+                      fill=(255, 255, 255),
+                  )
               frames.append(f)
 
-          durations = [95] * (len(frames) - 6) + [450] * 6
+          durations = [85] * (len(frames) - 6) + [450] * 6
 
           frames[0].save(
               "terminal-anim.gif",
@@ -100,5 +103,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add terminal-anim.gif
-          git diff --staged --quiet || git commit -m "chore: fix terminal typewriter GIF"
+          git diff --staged --quiet || git commit -m "chore: smooth typewriter cursor without black box"
           git push
