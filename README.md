@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:161b22,50:3b0764,100:6b21a8&height=160&section=header&text=LET%C3%8DCIA%20QUEIROZ&fontSize=36&fontColor=f5f3ff&fontAlignY=40&desc=Back-end%20%C2%B7%20Cloud%20%C2%B7%20DevSecOps&descAlignY=63&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:161b22,50:3b0764,100:6b21a8&height=160&section=header&text=LET%C3%8DCIA%20QUEIROZ&fontSize=36&fontColor=f5f3ff&fontAlignY=40&desc=Estudante%20de%20ADS%20%7C%20Faci%20Wyden&descAlignY=63&descSize=16" width="100%" />
 
 </div>
 
 ## Sobre mim
 
-Estudante de **Análise e Desenvolvimento de Sistemas (Faci Wyden)** em Belém/PA, com foco em **back-end**, **infraestrutura em nuvem** e **segurança (DevSecOps, AppSec e Purple Team)**.
+Estudante de **Análise e Desenvolvimento de Sistemas (Faci Wyden)** em Belém/PA. Atualmente estudando e praticando **back-end**, **banco de dados** e noções de **segurança** em projetos acadêmicos e pessoais.
 
 ## Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,ts,nodejs,c,postgres,supabase,docker,linux,git,github,githubactions,vscode,idea,pycharm&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=python,java,ts,c,postgres,supabase,git,github,linux,vscode,idea,pycharm&theme=dark" alt="Tech Stack" />
 </p>
 
 ## Connect
