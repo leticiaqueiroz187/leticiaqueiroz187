@@ -41,14 +41,30 @@
       <img src="terminal.jpg" width="280" alt="Terminal Linux e Cibersegurança" />
     </td>
     <td valign="middle">
+      <strong>OS & Shell</strong><br />
       <img src="https://img.shields.io/badge/LINUX-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
       <img src="https://img.shields.io/badge/CACHYOS-000000?style=for-the-badge&logo=archlinux&logoColor=white" alt="CachyOS" />
+      <img src="https://img.shields.io/badge/BASH-000000?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+      <br /><br />
+      <strong>Security & Scanning</strong><br />
       <img src="https://img.shields.io/badge/CYBERSECURITY-000000?style=for-the-badge&logo=shield&logoColor=white" alt="Cybersecurity" />
       <img src="https://img.shields.io/badge/TRIVY-000000?style=for-the-badge&logo=aquasecurity&logoColor=white" alt="Trivy" />
       <img src="https://img.shields.io/badge/GITLEAKS-000000?style=for-the-badge&logo=gnubash&logoColor=white" alt="Gitleaks" />
+      <br /><br />
+      <p>
+        Uso diário de <strong>CachyOS (Arch-based)</strong> no fluxo de desenvolvimento, com foco em linha de comando, automação de tarefas e boas práticas de segurança em código e repositórios.
+      </p>
     </td>
   </tr>
 </table>
+
+<h2 align="center">Activity & Languages</h2>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=leticiaqueiroz187&bg_color=0d1117&color=a855f7&line=a855f7&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+  <br /><br />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=leticiaqueiroz187&layout=compact&bg_color=000000&title_color=a855f7&text_color=e6edf3&hide_border=true" alt="Top Languages" />
+</div>
 
 <h2 align="center">Connect</h2>
 
