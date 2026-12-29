@@ -1,0 +1,105 @@
+name: Generate Terminal GIF
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 12 * * 0"
+
+permissions:
+  contents: write
+
+jobs:
+  build-gif:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Build subtle blinking cursor GIF from terminal.jpg
+        run: |
+          python - <<'EOF'
+          from PIL import Image, ImageDraw
+
+          base = Image.open("terminal.jpg").convert("RGB")
+          w, h = base.size
+          frames = []
+          # Ajuste fino se o cursor cair fora do canto inferior esquerdo
+          box = (int(w * 0.08), int(h * 0.88), int(w * 0.14), int(h * 0.93))
+
+          for on in (True, False, True, False):
+              frame = base.copy()
+              if on:
+                  draw = ImageDraw.Draw(frame)
+                  draw.rectangle(box, fill=(168, 85, 247))
+              frames.append(frame)
+
+          frames[0].save(
+              "terminal-anim.gif",
+              save_all=True,
+              append_images=frames[1:],
+              duration=450,
+              loop=0,
+              optimize=True,
+          )
+          EOF
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add terminal-anim.gif
+          git diff --staged --quiet || git commit -m "chore: update terminal animation"
+          git pushname: Generate Terminal GIF
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 12 * * 0"
+
+permissions:
+  contents: write
+
+jobs:
+  build-gif:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Build subtle blinking cursor GIF from terminal.jpg
+        run: |
+          python - <<'EOF'
+          from PIL import Image, ImageDraw
+
+          base = Image.open("terminal.jpg").convert("RGB")
+          w, h = base.size
+          frames = []
+          # Ajuste fino se o cursor cair fora do canto inferior esquerdo
+          box = (int(w * 0.08), int(h * 0.88), int(w * 0.14), int(h * 0.93))
+
+          for on in (True, False, True, False):
+              frame = base.copy()
+              if on:
+                  draw = ImageDraw.Draw(frame)
+                  draw.rectangle(box, fill=(168, 85, 247))
+              frames.append(frame)
+
+          frames[0].save(
+              "terminal-anim.gif",
+              save_all=True,
+              append_images=frames[1:],
+              duration=450,
+              loop=0,
+              optimize=True,
+          )
+          EOF
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add terminal-anim.gif
+          git diff --staged --quiet || git commit -m "chore: update terminal animation"
+          git push
