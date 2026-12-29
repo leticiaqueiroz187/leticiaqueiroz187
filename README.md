@@ -31,5 +31,5 @@ Estudante de **Análise e Desenvolvimento de Sistemas (Faci Wyden)** em Belém/P
 ## Contribution
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/leticiaqueiroz187/leticiaqueiroz187/main/contribution-graph.svg" alt="Contribution Graph" />
+  <img src="contribution-graph.svg" alt="Contribution Graph" />
 </div>
