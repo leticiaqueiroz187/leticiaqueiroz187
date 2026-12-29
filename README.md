@@ -15,39 +15,37 @@
       <h3>Oi! Sou a Letícia</h3>
       <p>
         Estudante de <strong>Análise e Desenvolvimento de Sistemas (Faci Wyden)</strong> em Belém/PA.
-        Atualmente focando em <strong>back-end</strong>, <strong>banco de dados</strong>, <strong>Linux</strong> e <strong>cibersegurança</strong> em projetos acadêmicos e pessoais.
+        Foco em <strong>back-end</strong>, <strong>banco de dados</strong>, <strong>Linux</strong> e <strong>cibersegurança</strong> em projetos acadêmicos e pessoais.
       </p>
     </td>
   </tr>
 </table>
 
-<h2 align="center">Tech Stack & Environment</h2>
+<h2 align="center">Tech Stack</h2>
+
+<div align="center">
+
+| Categoria | Tecnologias |
+| :--- | :--- |
+| **Languages** | ![Python](https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/JAVA-000000?style=for-the-badge&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/TYPESCRIPT-000000?style=for-the-badge&logo=typescript&logoColor=white) ![C](https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=white) |
+| **Back-end & DB** | ![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-000000?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/SUPABASE-000000?style=for-the-badge&logo=supabase&logoColor=white) |
+| **Tools** | ![Git](https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_CODE-000000?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/INTELLIJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white) ![PyCharm](https://img.shields.io/badge/PYCHARM-000000?style=for-the-badge&logo=pycharm&logoColor=white) |
+
+</div>
+
+<h2 align="center">Linux & Cybersecurity</h2>
 
 <table>
   <tr>
     <td width="300" align="center" valign="middle">
-      <img src="terminal.jpg" width="280" alt="Terminal leticiaqueiroz187" />
+      <img src="terminal.jpg" width="280" alt="Terminal Linux e Cibersegurança" />
     </td>
     <td valign="middle">
-      <strong>Languages</strong><br />
-      <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-      <br /><br />
-      <strong>Back-end & DB</strong><br />
-      <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-      <br /><br />
-      <strong>OS, Security & Tools</strong><br />
-      <img src="https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
-      <img src="https://img.shields.io/badge/CachyOS-0d1117?style=for-the-badge&logo=archlinux&logoColor=white" alt="CachyOS" />
-      <img src="https://img.shields.io/badge/Cybersecurity-0d1117?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Cibersegurança" />
-      <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-      <img src="https://img.shields.io/badge/VS_Code-0d1117?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-      <img src="https://img.shields.io/badge/IntelliJ_IDEA-0d1117?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
-      <img src="https://img.shields.io/badge/PyCharm-0d1117?style=for-the-badge&logo=pycharm&logoColor=white" alt="PyCharm" />
+      <img src="https://img.shields.io/badge/LINUX-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
+      <img src="https://img.shields.io/badge/CACHYOS-000000?style=for-the-badge&logo=archlinux&logoColor=white" alt="CachyOS" />
+      <img src="https://img.shields.io/badge/CYBERSECURITY-000000?style=for-the-badge&logo=shield&logoColor=white" alt="Cybersecurity" />
+      <img src="https://img.shields.io/badge/TRIVY-000000?style=for-the-badge&logo=aquasecurity&logoColor=white" alt="Trivy" />
+      <img src="https://img.shields.io/badge/GITLEAKS-000000?style=for-the-badge&logo=gnubash&logoColor=white" alt="Gitleaks" />
     </td>
   </tr>
 </table>
@@ -56,18 +54,12 @@
 
 <p align="center">
   <a href="https://leticiaqueiroz187.github.io">
-    <img src="https://img.shields.io/badge/PORTFOLIO-0d1117?style=for-the-badge&logo=gnubash&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=gnubash&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/let%C3%ADcia-queiroz-">
-    <img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:leticiaqueiroz187@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
-
-<h2 align="center">Contribution</h2>
-
-<div align="center">
-  <img src="contribution-graph.svg" alt="Contribution Graph" />
-</div>
