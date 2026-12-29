@@ -38,7 +38,7 @@
 <table>
   <tr>
     <td width="300" align="center" valign="middle">
-      <img src="terminal.jpg" width="280" alt="Terminal Linux e Cibersegurança" />
+      <img src="terminal-anim.gif" width="280" alt="Terminal animado leticiaqueiroz187" />
     </td>
     <td valign="middle">
       <strong>OS & Shell</strong><br />
@@ -58,12 +58,10 @@
   </tr>
 </table>
 
-<h2 align="center">Activity & Languages</h2>
+<h2 align="center">Activity</h2>
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=leticiaqueiroz187&bg_color=0d1117&color=a855f7&line=a855f7&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
-  <br /><br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=leticiaqueiroz187&layout=compact&bg_color=000000&title_color=a855f7&text_color=e6edf3&hide_border=true" alt="Top Languages" />
 </div>
 
 <h2 align="center">Connect</h2>
