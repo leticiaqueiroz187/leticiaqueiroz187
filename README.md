@@ -1,7 +1,6 @@
 <div align="center">
 
-<!-- Opcional: substitua esta linha por um banner PNG/GIF P&B ou roxo salvo no seu repo -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:161b22&height=140&section=header&text=LET%C3%8DCIA%20QUEIROZ&fontSize=34&fontColor=e6edf3&desc=ADS%20Student%20%C2%B7%20Faci%20Wyden&descAlignY=68&descSize=14" width="100%" alt="Banner" />
+<img src="banner.jpeg" width="100%" alt="Banner Letícia Queiroz" />
 
 <br />
 
@@ -12,10 +11,20 @@
 
 <h2 align="center">Know About Me</h2>
 
-<p align="center">
-  Olá! Sou a <strong>Letícia</strong>, estudante de <strong>Análise e Desenvolvimento de Sistemas (Faci Wyden)</strong> em Belém/PA.<br />
-  Atualmente estou estudando e praticando <strong>back-end</strong>, <strong>banco de dados</strong> e noções de <strong>segurança</strong> em projetos acadêmicos e pessoais.
-</p>
+<table>
+  <tr>
+    <td width="190" align="center">
+      <img src="about.jpeg" width="170" alt="Borboleta ASCII" />
+    </td>
+    <td>
+      <h3>Oi! Sou a Letícia</h3>
+      <p>
+        Estudante de <strong>Análise e Desenvolvimento de Sistemas (Faci Wyden)</strong> em Belém/PA.
+        Atualmente estudando e praticando <strong>back-end</strong>, <strong>banco de dados</strong> e noções de <strong>segurança</strong> em projetos acadêmicos e pessoais.
+      </p>
+    </td>
+  </tr>
+</table>
 
 <h2 align="center">Tech Stack</h2>
 
@@ -27,6 +36,10 @@
 | **Back-end & DB** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=white) |
 | **Tools** | ![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-0d1117?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-0d1117?style=for-the-badge&logo=intellijidea&logoColor=white) ![PyCharm](https://img.shields.io/badge/PyCharm-0d1117?style=for-the-badge&logo=pycharm&logoColor=white) |
 
+</div>
+
+<div align="center">
+  <img src="terminal.jpg" width="340" alt="Terminal leticiaqueiroz187" />
 </div>
 
 <h2 align="center">Connect</h2>
