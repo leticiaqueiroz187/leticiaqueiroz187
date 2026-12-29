@@ -1,0 +1,24 @@
+name: Gerar grafico cinza
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: leticiaqueiroz187
+          outputs: |
+            contribution-graph.svg?color_snake=#ffffff&color_dots=#161b22,#484f58,#8b949e,#c9d1d9,#ffffff
+      - uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: update contribution graph"
+          file_pattern: contribution-graph.svg
