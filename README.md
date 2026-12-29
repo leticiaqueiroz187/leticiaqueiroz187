@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src=".github/banner.jpeg" width="100%" alt="Banner Letícia Queiroz" />
+<img src="banner.jpeg" width="100%" alt="Banner Letícia Queiroz" />
 
 </div>
 
@@ -9,7 +9,7 @@
 <table>
   <tr>
     <td width="190" align="center">
-      <img src=".github/about.jpeg" width="170" alt="Borboleta ASCII" />
+      <img src="about.jpeg" width="170" alt="Borboleta ASCII" />
     </td>
     <td>
       <h3>Oi! Sou a Letícia</h3>
@@ -26,7 +26,7 @@
 <table>
   <tr>
     <td width="300" align="center" valign="middle">
-      <img src=".github/terminal.jpg" width="280" alt="Terminal leticiaqueiroz187" />
+      <img src="terminal.jpg" width="280" alt="Terminal leticiaqueiroz187" />
     </td>
     <td valign="middle">
       <strong>Languages</strong><br />
